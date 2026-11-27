@@ -1,0 +1,12 @@
+GitHub Pages fix for web-design-course
+
+Upload these files to the ROOT of the existing repository, preserving folders:
+- app.js (replace existing)
+- course-data.js (replace existing)
+- assets/workspace.svg (add this file; GitHub will create the assets folder)
+
+Keep the existing /tasks folder and its PNG files. The updated course-data.js
+uses paths like tasks/html-hobby.png, matching that folder.
+
+The updated app.js skips the server-only /api/content request on GitHub Pages,
+so the static site no longer makes that request.
