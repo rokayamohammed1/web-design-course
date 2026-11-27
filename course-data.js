@@ -392,7 +392,7 @@ window.COURSE = {
         "Choose whether the link opens in the same tab or a new tab"
       ],
       "bonus": "Add a second paragraph describing a favorite hobby.",
-      "image": "assets/tasks/html-hobby.png"
+      "image": "tasks/html-hobby.png"
     },
     {
       "id": "t2",
@@ -408,7 +408,7 @@ window.COURSE = {
         "Use hr and br at least once"
       ],
       "bonus": "Add another row to your table.",
-      "image": "assets/tasks/html-books.png"
+      "image": "tasks/html-books.png"
     },
     {
       "id": "t3",
@@ -424,7 +424,7 @@ window.COURSE = {
         "Use span inside a sentence"
       ],
       "bonus": "Create two content groups with different class names.",
-      "image": "assets/tasks/html-game-world.png"
+      "image": "tasks/html-game-world.png"
     },
     {
       "id": "t4",
@@ -440,7 +440,7 @@ window.COURSE = {
         "Add a submit button"
       ],
       "bonus": "Add a password input.",
-      "image": "assets/tasks/login-form-only.png"
+      "image": "tasks/login-form-only.png"
     },
     {
       "id": "t5",
@@ -456,7 +456,7 @@ window.COURSE = {
         "Link the external stylesheet"
       ],
       "bonus": "Use more than one class selector.",
-      "image": "assets/tasks/css-profile-card.png"
+      "image": "tasks/css-profile-card.png"
     },
     {
       "id": "t6",
@@ -474,7 +474,7 @@ window.COURSE = {
         "Keep all content centered and readable over the background"
       ],
       "bonus": "Use a subtle dark overlay to improve text readability.",
-      "image": "assets/tasks/bakery-only.png"
+      "image": "tasks/bakery-only.png"
     },
     {
       "id": "t7",
@@ -491,7 +491,7 @@ window.COURSE = {
         "Use margin, padding, width, background-color, color, and border-radius where needed"
       ],
       "bonus": "Make the layout look balanced and adjust it for smaller screens.",
-      "image": "assets/tasks/css-session-3-portfolio-hero.png"
+      "image": "tasks/css-session-3-portfolio-hero.png"
     },
     {
       "id": "t8",
@@ -509,7 +509,7 @@ window.COURSE = {
         "Use Flexbox properties to align card content"
       ],
       "bonus": "Create a second card with a different visual style.",
-      "image": "assets/tasks/css-final-profile-card.png"
+      "image": "tasks/css-final-profile-card.png"
     }
   ],
   "resources": [
